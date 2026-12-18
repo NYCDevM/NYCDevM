@@ -21,14 +21,14 @@
 
 ## 🚀 About Me
 
-- 🎓 First-term university student — Discrete Mathematics & Computer Science fundamentals
+- 🎓 First-term **Computer Engineering** student
 - 📱 I build **Android apps** with Kotlin & Jetpack Compose
 - 🤖 I design and run **Telegram bots** — music, games, group tools and automation
 - 🎵 I maintain a large music archive and the player app around it
 - 🛠️ I learn by building: ship it, test it live, fix it, repeat
 - 🌙 I run **NYC AFTERDARK**, a bilingual AI-news channel, and make GPU-buying Shorts on YouTube
 
-> سلام! محمد هستم؛ با ساختن یاد می‌گیرم — اپ اندروید، بات تلگرام و هر چیزی که بشه واقعی تستش کرد.
+> سلام! محمد هستم، دانشجوی مهندسی کامپیوتر؛ با ساختن یاد می‌گیرم — اپ اندروید، بات تلگرام و هر چیزی که بشه واقعی تستش کرد.
 
 ---
 
