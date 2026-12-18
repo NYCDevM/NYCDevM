@@ -132,7 +132,7 @@ A public self-builder bot service plus «گپ‌بان NYC», a group-guard syst
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=M-Vagheidust&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=2dd4bf&line=d97706&point=ffffff&area=true" width="100%" alt="Contribution graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M-Vagheidust&theme=tokyonight" width="100%" alt="Profile details" />
 
 </div>
 
@@ -144,7 +144,7 @@ A public self-builder bot service plus «گپ‌بان NYC», a group-guard syst
 
 <a href="https://x.com/mvagheidust"><img src="https://img.shields.io/badge/X_(Twitter)-@mvagheidust-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://t.me/MohammadVghdst"><img src="https://img.shields.io/badge/Telegram-@MohammadVghdst-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-<a href="https://www.youtube.com/@Bayadha-Nabayadha"><img src="https://img.shields.io/badge/YouTube-بایدها_نبایدها-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+<a href="https://www.youtube.com/@Bayadha-Nabayadha"><img src="https://img.shields.io/badge/YouTube-Bayadha_Nabayadha-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 
 <br/><br/>
 
