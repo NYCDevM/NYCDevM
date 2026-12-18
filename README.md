@@ -4,13 +4,13 @@
 
 <img src="assets/name-handwritten.png" width="640" alt="Hello, I'm Mohammad" />
 
-<a href="https://github.com/M-Vagheidust">
+<a href="https://github.com/NYCDevM">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=I+build+Android+apps+and+Telegram+bots;I+learn+by+building+real+things" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://github.com/M-Vagheidust?tab=followers"><img src="https://img.shields.io/github/followers/M-Vagheidust?style=for-the-badge&logo=github&color=0f766e&labelColor=0d1117" alt="GitHub followers" /></a>
+<a href="https://github.com/NYCDevM?tab=followers"><img src="https://img.shields.io/github/followers/NYCDevM?style=for-the-badge&logo=github&color=0f766e&labelColor=0d1117" alt="GitHub followers" /></a>
 <a href="https://x.com/mvagheidust"><img src="https://img.shields.io/badge/X-@mvagheidust-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117" alt="X" /></a>
 <a href="https://t.me/MohammadVghdst"><img src="https://img.shields.io/badge/Telegram-@MohammadVghdst-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram" /></a>
 <a href="https://www.youtube.com/@Bayadha-Nabayadha"><img src="https://img.shields.io/badge/YouTube-@Bayadha--Nabayadha-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube" /></a>
@@ -43,8 +43,8 @@ A fully customizable Android music player — 14+ themes, a manual SVG theme eng
 
 **Stack:** Kotlin · Jetpack Compose · Media3
 
-<a href="https://github.com/M-Vagheidust/NYC-Player"><img src="https://img.shields.io/badge/View_Repository-0f766e?style=flat-square&logo=github&logoColor=white" alt="NYC Player repo" /></a>
-<a href="https://github.com/M-Vagheidust/NYC-Player/releases"><img src="https://img.shields.io/badge/Download_APK-d97706?style=flat-square&logo=android&logoColor=white" alt="Download APK" /></a>
+<a href="https://github.com/NYCDevM/NYC-Player"><img src="https://img.shields.io/badge/View_Repository-0f766e?style=flat-square&logo=github&logoColor=white" alt="NYC Player repo" /></a>
+<a href="https://github.com/NYCDevM/NYC-Player/releases"><img src="https://img.shields.io/badge/Download_APK-d97706?style=flat-square&logo=android&logoColor=white" alt="Download APK" /></a>
 
     </td>
     <td width="50%" valign="top">
@@ -125,16 +125,16 @@ A public self-builder bot service plus «گپ‌بان NYC», a group-guard syst
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=M-Vagheidust&custom_title=Mohammad%27s%20GitHub%20Stats&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2dd4bf&icon_color=d97706&text_color=c9d1d9" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-Vagheidust&custom_title=Most%20Used%20Languages&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2dd4bf&text_color=c9d1d9" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=NYCDevM&custom_title=Mohammad%27s%20GitHub%20Stats&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2dd4bf&icon_color=d97706&text_color=c9d1d9" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NYCDevM&custom_title=Most%20Used%20Languages&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2dd4bf&text_color=c9d1d9" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=M-Vagheidust&theme=tokyonight&hide_border=true&background=0d1117&ring=2dd4bf&fire=d97706&currStreakLabel=2dd4bf" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=NYCDevM&theme=tokyonight&hide_border=true&background=0d1117&ring=2dd4bf&fire=d97706&currStreakLabel=2dd4bf" alt="GitHub streak" />
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M-Vagheidust&theme=tokyonight" width="100%" alt="Profile details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NYCDevM&theme=tokyonight" width="100%" alt="Profile details" />
 
 </div>
 
@@ -150,7 +150,7 @@ A public self-builder bot service plus «گپ‌بان NYC», a group-guard syst
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=M-Vagheidust&style=for-the-badge&color=0f766e&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=NYCDevM&style=for-the-badge&color=0f766e&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
