@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d3b3e,50:0f766e,100:d97706&height=220&section=header&text=Mohammad%20Vagheidust&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Android%20%7C%20Telegram%20Bots%20%7C%20Building%20by%20Learning&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Mohammad Vagheidust" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d3b3e,50:0f766e,100:d97706&height=220&section=header&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Android%20%7C%20Telegram%20Bots%20%7C%20Building%20by%20Learning&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Mohammad" />
+
+<img src="assets/name-handwritten.png" width="640" alt="Hello, I'm Mohammad" />
 
 <a href="https://github.com/M-Vagheidust">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=Hello%2C+I'm+Mohammad+Vagheidust+%F0%9F%91%8B;I+build+Android+apps+and+Telegram+bots;I+learn+by+building+real+things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=I+build+Android+apps+and+Telegram+bots;I+learn+by+building+real+things" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -26,7 +28,7 @@
 - 🛠️ I learn by building: ship it, test it live, fix it, repeat
 - 🌙 I run **NYC AFTERDARK**, a bilingual AI-news channel, and make GPU-buying Shorts on YouTube
 
-> سلام! محمد واقعی‌دوستم؛ با ساختن یاد می‌گیرم — اپ اندروید، بات تلگرام و هر چیزی که بشه واقعی تستش کرد.
+> سلام! محمد هستم؛ با ساختن یاد می‌گیرم — اپ اندروید، بات تلگرام و هر چیزی که بشه واقعی تستش کرد.
 
 ---
 
@@ -123,8 +125,8 @@ A public self-builder bot service plus «گپ‌بان NYC», a group-guard syst
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=M-Vagheidust&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2dd4bf&icon_color=d97706&text_color=c9d1d9" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-Vagheidust&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2dd4bf&text_color=c9d1d9" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=M-Vagheidust&custom_title=Mohammad%27s%20GitHub%20Stats&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2dd4bf&icon_color=d97706&text_color=c9d1d9" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-Vagheidust&custom_title=Most%20Used%20Languages&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2dd4bf&text_color=c9d1d9" alt="Top languages" />
 
 <br/>
 
