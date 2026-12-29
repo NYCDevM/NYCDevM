@@ -12,7 +12,7 @@
 
 <a href="https://github.com/NYCDevM?tab=followers"><img src="https://img.shields.io/github/followers/NYCDevM?style=for-the-badge&logo=github&color=0f766e&labelColor=0d1117" alt="GitHub followers" /></a>
 <a href="https://x.com/mvagheidust"><img src="https://img.shields.io/badge/X-@mvagheidust-000000?style=for-the-badge&logo=x&logoColor=white&labelColor=0d1117" alt="X" /></a>
-<a href="https://t.me/MohammadVghdst"><img src="https://img.shields.io/badge/Telegram-@MohammadVghdst-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram" /></a>
+<a href="https://t.me/NYCStack"><img src="https://img.shields.io/badge/Telegram-@NYCStack-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram" /></a>
 <a href="https://www.youtube.com/@Bayadha-Nabayadha"><img src="https://img.shields.io/badge/YouTube-@Bayadha--Nabayadha-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube" /></a>
 
 </div>
@@ -54,7 +54,7 @@ A Telegram music bot with a growing archive of 14,700+ tracks — search in Engl
 
 **Stack:** Node.js · SQLite · Telegram Bot API
 
-<a href="https://t.me/spotigap_bot"><img src="https://img.shields.io/badge/Open_in_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="GapMusic bot" /></a> <a href="https://github.com/NYCDevM/Site-GapMusic"><img src="https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white" alt="Site-GapMusic repo" /></a>
+<a href="https://t.me/spotigap_bot"><img src="https://img.shields.io/badge/Open_in_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="GapMusic bot" /></a>
 
     </td>
   </tr>
@@ -145,7 +145,7 @@ A public self-builder bot service plus «گپ‌بان NYC», a group-guard syst
 <div align="center">
 
 <a href="https://x.com/mvagheidust"><img src="https://img.shields.io/badge/X_(Twitter)-@mvagheidust-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://t.me/MohammadVghdst"><img src="https://img.shields.io/badge/Telegram-@MohammadVghdst-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+<a href="https://t.me/NYCStack"><img src="https://img.shields.io/badge/Telegram-@NYCStack-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 <a href="https://www.youtube.com/@Bayadha-Nabayadha"><img src="https://img.shields.io/badge/YouTube-Bayadha_Nabayadha-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 
 <br/><br/>
