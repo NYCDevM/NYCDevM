@@ -28,7 +28,6 @@
 - 🛠️ I learn by building: ship it, test it live, fix it, repeat
 - 🌙 I run **NYC AFTERDARK**, a bilingual AI-news channel, and make GPU-buying Shorts on YouTube
 
-> سلام! محمد هستم، دانشجوی مهندسی کامپیوتر؛ با ساختن یاد می‌گیرم — اپ اندروید، بات تلگرام و هر چیزی که بشه واقعی تستش کرد.
 
 ---
 
