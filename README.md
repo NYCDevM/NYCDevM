@@ -55,6 +55,7 @@ A Telegram music bot with a growing archive of 14,700+ tracks — search in Engl
 **Stack:** Node.js · SQLite · Telegram Bot API
 
 <a href="https://t.me/spotigap_bot"><img src="https://img.shields.io/badge/Open_in_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="GapMusic bot" /></a>
+<a href="https://github.com/NYCDevM/Site-GapMusic"><img src="https://img.shields.io/badge/View_Repository-0f766e?style=flat-square&logo=github&logoColor=white" alt="GapMusic repo" /></a>
 
     </td>
   </tr>
